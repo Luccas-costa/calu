@@ -72,8 +72,8 @@ function getDailyData() {
     day: "2-digit",
   }).formatToParts(date);
 
-  const get = (type) => Number(parts.find((p) => p.type === type).value);
-
+  const get = (type: string): number =>
+    Number(parts.find((p) => p.type === type)?.value ?? 0);
   const day = Math.floor(
     Date.UTC(get("year"), get("month") - 1, get("day")) / 86400000,
   );
