@@ -292,7 +292,7 @@ export default function Home() {
             Hoje, amanhã e em todas as outras vidas.
           </p>
           <p className="text-[10px] uppercase tracking-[0.25em] text-[#bd8b9d]">
-            Com amor, Lucas
+            Com amor, momozi
           </p>
         </footer>
       </section>
