@@ -32,7 +32,7 @@ const unidades = [
   "eternidades de amor %",
   "galáxias de amor %",
   "vidas inteiras de amor %",
-  "corações apaixonados %",
+  "infinitos %",
   "infinitos multiplicados %",
 ];
 
@@ -168,7 +168,7 @@ export default function Home() {
           className="mb-10 flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-[#aa7186]"
         >
           <Sparkles size={12} />
-          Para o amor da minha vida
+          Para minha princesinha
         </motion.div>
 
         {/* Coração interativo */}
@@ -224,11 +224,11 @@ export default function Home() {
         </div>
 
         <p className="mt-3 text-[10px] tracking-widest text-[#b27b8d]">
-          TOQUE NO CORAÇÃO
+          TOCA NO CORAÇÃO
         </p>
 
         <h1 className="mt-8 font-serif text-4xl font-normal leading-tight text-[#70243F]">
-          O quanto eu te amo
+          O quanto eu ti amu
           <br />
           <span className="italic text-[#9D3155]">hoje?</span>
         </h1>
